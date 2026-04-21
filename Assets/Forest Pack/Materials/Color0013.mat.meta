@@ -1,15 +1,8 @@
 fileFormatVersion: 2
-guid: 26bc21095a28d474fbcfae7cbbb72835
+guid: d99ce762d2da9464d8dedab0b168b89f
 NativeFormatImporter:
   externalObjects: {}
   mainObjectFileID: 0
   userData: 
   assetBundleName: 
   assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 209273
-  packageName: Simple Forest Pack
-  packageVersion: 1.1
-  assetPath: Assets/Forest Pack/Materials/Color0013.mat
-  uploadId: 475017

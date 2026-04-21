@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: d22439ddc02984f4090d89ccf493baee
+timeCreated: 1548506026
+licenseType: Store
+DefaultImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 138709
+  packageName: White Rabbit
+  packageVersion: 1.0
+  assetPath: Assets/Rabbits/Demo/Scenes/WhiteRabbitDemoScene.unity
+  uploadId: 291714

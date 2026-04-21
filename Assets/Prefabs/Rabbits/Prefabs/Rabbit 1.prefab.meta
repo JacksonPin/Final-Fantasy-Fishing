@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: c069d147ca250234fa30c13b361d5d04
+timeCreated: 1548413518
+licenseType: Store
+NativeFormatImporter:
+  mainObjectFileID: 100100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 138709
+  packageName: White Rabbit
+  packageVersion: 1.0
+  assetPath: Assets/Rabbits/Prefabs/Rabbit 1.prefab
+  uploadId: 291714
