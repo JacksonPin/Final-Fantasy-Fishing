@@ -1,0 +1,35 @@
+{
+    "version": 1,
+    "name": "Minigame",
+    "maps": [
+        {
+            "name": "New action map",
+            "id": "c6401906-6e5e-49a5-96a4-51da4092245f",
+            "actions": [
+                {
+                    "name": "Hit",
+                    "type": "Button",
+                    "id": "b90927e7-fe5e-41ae-90fc-91e1ed4b62cc",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "218e0428-ae16-4e24-82d1-0b0fa3dd3669",
+                    "path": "<XRController>{RightHand}/triggerPressed",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Hit",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}

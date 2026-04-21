@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8f97577e434b0e4419912e6e5e7891f1, type: 3}
+  m_Name: Fish_Trout
+  m_EditorClassIdentifier: Assembly-CSharp::FishData
+  fishName: Minnow
+  description: 
+  icon: {fileID: 0}
+  fishPrefab: {fileID: 0}
+  baseValue: 10
+  minSize: 0.1
+  maxSize: 0.3
+  monsterSizeMultiplier: {x: 3, y: 5}
+  monsterChance: 0.02
+  normalChance: 0.75
+  silverChance: 0.2
+  goldChance: 0.05
+  barRotationSpeed: 3
+  greenZoneSize: 0.12
+  yellowZoneSize: 0.3
+  reelDrainRate: 0.05
