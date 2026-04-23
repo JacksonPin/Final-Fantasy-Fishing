@@ -10,9 +10,9 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 8f97577e434b0e4419912e6e5e7891f1, type: 3}
-  m_Name: FIsh_Bass
+  m_Name: Fish_Chamoy
   m_EditorClassIdentifier: Assembly-CSharp::FishData
-  fishName: Minnow
+  fishName: Chamoy
   description: 
   icon: {fileID: 0}
   fishPrefab: {fileID: 0}
