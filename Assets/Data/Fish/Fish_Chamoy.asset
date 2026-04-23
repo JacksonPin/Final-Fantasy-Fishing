@@ -15,13 +15,13 @@ MonoBehaviour:
   fishName: Chamoy
   description: 
   icon: {fileID: 0}
-  fishPrefab: {fileID: 0}
+  fishPrefab: {fileID: 7660056815385157646, guid: 35b7195a6107d514e842806a72d31d57, type: 3}
   baseValue: 10
   minSize: 0.1
   maxSize: 0.3
   monsterSizeMultiplier: {x: 3, y: 5}
-  monsterChance: 0.02
-  normalChance: 0.577
+  monsterChance: 0
+  normalChance: 0.524
   silverChance: 0.2
   goldChance: 0.05
   barRotationSpeed: 3
